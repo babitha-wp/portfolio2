@@ -1,0 +1,613 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Babitha Portfolio</title>
+
+  <link rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+
+  <style>
+    @keyframes fadeIn{
+  from{
+    opacity:0;
+  }
+
+  to{
+    opacity:1;
+  }
+}
+
+.about{
+   animation:fadeIn 2s;
+}
+@keyframes float{
+
+  0%{
+    transform:translateY(0px);
+  }
+
+  50%{
+    transform:translateY(-10px);
+  }
+
+  100%{
+    transform:translateY(0px);
+  }
+}
+
+.profile img{
+   animation:float 3s infinite;
+}
+button:hover{
+   transform:scale(1.1);
+   transition:0.3s;
+}
+.profile{
+   box-shadow:0 0 20px blue;
+}
+
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:Arial, sans-serif;
+      scroll-behavior:smooth;
+    }
+
+    body{
+      background:black;
+      color:white;
+    }
+
+    /* Navbar */
+
+    nav{
+      width:100%;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      padding:20px 10%;
+      position:sticky;
+      top:0;
+      background:black;
+      z-index:1000;
+    }
+
+    nav h2{
+      color:#3b4bff;
+    }
+
+    nav ul{
+      display:flex;
+      gap:25px;
+      list-style:none;
+    }
+
+    nav ul li a{
+      color:white;
+      text-decoration:none;
+      transition:0.3s;
+    }
+
+    nav ul li a:hover{
+      color:#7c3bff;
+    }
+
+    .hire-btn{
+      padding:10px 20px;
+      background:#3b4bff;
+      border:none;
+      border-radius:25px;
+      color:white;
+      cursor:pointer;
+    }
+
+    /* Hero Section */
+
+    .hero{
+      width:90%;
+      margin:40px auto;
+      border:1px solid #3b48ff;
+      border-radius:20px;
+      padding:50px;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      flex-wrap:wrap;
+      box-shadow:0 0 20px rgba(72, 1, 1, 0.3);
+    }
+
+    .hero-text h3{
+      color:#3e3bff;
+      font-size:28px;
+    }
+
+    .hero-text h1{
+      font-size:60px;
+      margin-top:10px;
+    }
+
+    .hero-text p{
+      margin-top:20px;
+      color:#ccc;
+      line-height:1.7;
+    }
+
+    .social-icons{
+      margin-top:20px;
+    }
+
+    .social-icons i{
+      margin-right:15px;
+      font-size:20px;
+      cursor:pointer;
+      color:white;
+    }
+
+    .buttons{
+      margin-top:25px;
+    }
+
+    .buttons button{
+      padding:12px 25px;
+      border:none;
+      border-radius:25px;
+      margin-right:10px;
+      cursor:pointer;
+      font-weight:bold;
+    }
+
+    .download{
+      background:#893bff;
+      color:white;
+    }
+
+    .contact{
+      background:transparent;
+      border:1px solid white;
+      color:white;
+    }
+
+    /* Profile */
+
+    .profile{
+      width:300px;
+      height:300px;
+      border-radius:50%;
+      border:6px solid #553bff;
+      overflow:hidden;
+      box-shadow:0 0 30px #3b3bff;
+    }
+
+    .profile img{
+      width:100%;
+      height:100%;
+      object-fit:cover;
+    }
+
+    /* Sections */
+
+    section{
+      width:90%;
+      margin:30px auto;
+      border:1px solid #222;
+      border-radius:20px;
+      padding:40px;
+      background:#0d0d0d;
+    }
+
+    .title{
+      text-align:center;
+      margin-bottom:30px;
+      color:#3b4fff;
+      font-size:32px;
+    }
+
+    /* About */
+
+    .about{
+      display:flex;
+      gap:30px;
+      flex-wrap:wrap;
+      align-items:center;
+    }
+
+    .about img{
+      width:200px;
+      border-radius:20px;
+    }
+
+    .about-text{
+      flex:1;
+      line-height:1.8;
+      color:#ccc;
+    }
+    .about-text{
+   font-family: 'Poppins', sans-serif;
+   font-size:18px;
+   line-height:1.8;
+   letter-spacing:0.5px;
+   color:#dcdcdc;
+}
+.resume-btn{
+
+    display:inline-block;
+    margin-top:20px;
+    padding:12px 28px;
+
+    background:#3b82f6;
+
+    color:white;
+    text-decoration:none;
+
+    border-radius:30px;
+
+    font-weight:bold;
+
+    transition:0.3s;
+}
+
+.resume-btn:hover{
+
+    background:#2563eb;
+
+    box-shadow:0 0 20px #3b82f6;
+
+    transform:scale(1.05);
+    }
+
+
+    /* Skills */
+
+    .skills{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(150px,1fr));
+      gap:20px;
+    }
+
+    .skill-box{
+      border:1px solid #3e3bff;
+      padding:30px;
+      text-align:center;
+      border-radius:15px;
+      transition:0.3s;
+    }
+
+    .skill-box:hover{
+      transform:translateY(-5px);
+      box-shadow:0 0 15px #723bff;
+    }
+    .skills-container{
+  display:flex;
+  gap:20px;
+  justify-content:center;
+  flex-wrap:wrap;
+}
+
+.skill-box{
+  width:250px;
+  height:120px;
+  border:2px solid #3b82f6;
+  border-radius:15px;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  background:#111827;
+  box-shadow:0 0 15px #3b82f6;
+}
+
+.skill-box i{
+  font-size:40px;
+  color:#3b82f6;
+  margin-bottom:10px;
+}
+
+.skill-box h3{
+  color:white;
+}
+
+    /* Projects */
+
+    .projects{
+      display:grid;
+      gap:20px;
+    }
+
+    .project-card{
+      border:1px solid #3b55ff;
+      padding:20px;
+      border-radius:15px;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      flex-wrap:wrap;
+    }
+
+    .project-card button{
+      background:#523bff;
+      color:white;
+      border:color(srgb red green blue);
+      padding:10px 20px;
+      border-radius:20px;
+      cursor:pointer;
+    }
+
+    /* Contact Form */
+
+    form{
+      display:flex;
+      flex-direction:column;
+      gap:20px;
+    }
+
+    input, textarea{
+      padding:15px;
+      background:black;
+      border:1px solid #3b3bff;
+      border-radius:10px;
+      color:white;
+    }
+
+    textarea{
+      height:150px;
+    }
+
+    form button{
+      background:#3e3bff;
+      color:white;
+      border:none;
+      padding:15px;
+      border-radius:10px;
+      cursor:pointer;
+      font-size:16px;
+    }
+
+    /* Footer */
+
+    footer{
+      text-align:center;
+      padding:30px;
+      color:#999;
+    }
+
+    /* Responsive */
+
+    @media(max-width:768px){
+
+      nav{
+        flex-direction:column;
+        gap:20px;
+      }
+
+      nav ul{
+        flex-wrap:wrap;
+        justify-content:center;
+      }
+
+      .hero{
+        text-align:center;
+        justify-content:center;
+      }
+
+      .hero-text h1{
+        font-size:45px;
+      }
+
+      .profile{
+        margin-top:30px;
+      }
+
+      .about{
+        justify-content:center;
+      }
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <!-- Navbar -->
+
+  <nav>
+
+    <h2>Babitha.</h2>
+
+    <ul>
+      <li><a href="#">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+
+    <button class="hire-btn">Hire Me</button>
+
+  </nav>
+
+  <!-- Hero -->
+
+  <div class="hero">
+
+    <div class="hero-text">
+
+      <h3>Hello, I'm</h3>
+
+      <h1>Babitha sri</h1>
+
+      <p>
+        B.Tech Artificial Intelligence and Data Sceince <br>
+        Frontend developer<br>
+        I build beautiful responsive websites.
+      </p>
+
+      <div class="social-icons">
+        <i class="fab fa-linkedin"></i>
+        <i class="fab fa-instagram"></i>
+        <i class="fab fa-github"></i>
+        <i class="fab fa-facebook"></i>
+        <i class="fab fa-whatsapp"></i>
+
+        
+      </div>
+
+      <div class="buttons">
+        <button class="download">Download CV</button>
+        <button class="contact">Contact Me</button>
+      </div>
+
+    </div>
+
+    <div class="profile">
+
+      <img src="pph.jpeg" alt="Babitha">
+
+    </div>
+
+  </div>
+
+  <!-- About -->
+
+  <section id="about">
+
+    <h2 class="title">About Me</h2>
+
+    <div class="about">
+
+      <img src="ph1.jpeg">
+
+      <div class="about-text">
+
+        <p>
+          I am a dedicated and enthusisdtic B.Tech AI & DS student with a strong passion for technology and problem solving. I enjoy learning new things and exploring innovative ideas in the fiels of Artificial intelligence and data science. I am a quick leaner, hardworking and always ready to taken on new challenges to improve my skills and grow as a professional
+
+        </p>
+
+        <br>
+
+        <p>Name : Babitha sri</p>
+        <p>Email : babirithu2010@gmail.com</p>
+        <p>Location : pollachi
+        </p>
+        <a href="resume.jpeg" download class="resume-btn">
+   Download Resume
+</a>
+
+      </div>
+    
+       </div>
+
+
+
+
+
+
+      </div>
+
+  </section>
+  
+
+  <!-- Skills -->
+
+  <section id="skills">
+
+    <h2 class="title">Skills</h2>
+
+    <div class="skills">
+
+      <div class="skill-box">
+        <i class="fa-brands fa-html5"></i>
+        <h3>HTML</h3>
+      </div>
+
+      <div class="skill-box">
+        <i class="fa-brands fa-css3"></i>
+        <h3>CSS</h3>
+      </div>
+
+      <div class="skill-box">
+        <i class="fa-brands fa-js"></i>
+        <h3>JavaScript</h3>
+      </div>
+
+      <div class="skill-box">
+        <i class="fa-brands fa-python"></i>
+        <h3>Python</h3>
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- Projects -->
+
+  <section id="projects">
+
+    <h2 class="title">Projects</h2>
+
+    <div class="projects">
+
+      <div class="project-card">
+        <div>
+          <h3>Portfolio Website</h3>
+          <p>Created using HTML CSS JS</p>
+        </div>
+
+      
+      </div>
+
+      <div class="project-card">
+        <div>
+          <h3>FlappyCopter game</h3>
+          <p>created using frontend</p>
+        </div>
+
+      </div>
+        
+
+      <div class="project-card">
+        <div>
+          <h3>school Website</h3>
+          <p>created using HTML CSS JS</p>
+        </div>
+
+        
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- Contact -->
+
+  <section id="contact">
+
+    <h2 class="title">Let's Connect</h2>
+
+    <form>
+
+      <input type="text" placeholder="Your Name">
+
+      <input type="email" placeholder="Your Email">
+
+      <textarea placeholder="Your Message"></textarea>
+
+      <button type="submit">Send Message</button>
+
+    </form>
+
+  </section>
+
+  <!-- Footer -->
+
+  <footer>
+
+    <p>© 2026 Babitha. All Rights Reserved.</p>
+
+  </footer>
+
+</body>
+</html>
